@@ -1,0 +1,3 @@
+# Ce projet n'utilise que la bibliothèque standard Python (3.10+) :
+# abc, enum, dataclasses, json, csv, sqlite3, logging, datetime, pathlib.
+# Aucune dépendance externe n'est nécessaire pour exécuter main.py.
